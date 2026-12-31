@@ -199,7 +199,6 @@ export default function App() {
               <p><strong>Address:</strong> {order.address}</p>
               <p><strong>Payment:</strong> {String(order.paymentMethod || "cod").toUpperCase()} ({order.paymentStatus || "pending"})</p>
               <p><strong>Status:</strong> {order.status || "placed"}</p>
-              <p><strong>Customer OTP:</strong> {order.deliveryOtp || "Waiting..."}</p>
 
               {!isDelivered ? (
                 <>
